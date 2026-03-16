@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Редагування Жорсткого Диска</title>
+</head>
+<body>
+
+    <div class="modal-overlay">
+        
+        <div class="modal-window">
+            
+            <div class="modal-header">
+                <span class="header-title">Параметри жорсткого диска</span>
+                <button class="close-btn">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <div class="input-field">
+                    <label>Модель:</label>
+                    <input type="text" class="modal-input" placeholder="Введіть виробника та модель...">
+                </div>
+
+                <div class="input-row">
+                    <div class="input-field">
+                        <label>Тип:</label>
+                        <select class="modal-select">
+                            <option value="internal">Внутрішній</option>
+                            <option value="external">Зовнішній</option>
+                        </select>
+                    </div>
+                    <div class="input-field">
+                        <label>Обсяг (ГБ):</label>
+                        <input type="number" class="modal-input" placeholder="Наприклад: 1000">
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-field">
+                        <label>Інтерфейс:</label>
+                        <input type="text" class="modal-input" placeholder="SATA III, USB 3.0...">
+                    </div>
+                    <div class="input-field">
+                        <label>Швидкість (об/хв):</label>
+                        <input type="text" class="modal-input" placeholder="7200, 5400...">
+                    </div>
+                </div>
+
+                <div class="image-section">
+                    <label>Зображення об'єкта:</label>
+                    <div class="image-preview">
+                        <img src="hdd-placeholder.png" alt="HDD Preview" id="preview-img">
+                    </div>
+                    <input type="file" class="file-input">
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="confirm-btn">Підтвердити</button>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>

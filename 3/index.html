@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма реєстрації</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <form action="#">
+            <div class="form-content">
+                <div class="section registration-data">
+                    <h2>Registration form</h2>
+                    
+                    <div class="input-group">
+                        <span class="icon user-icon"></span>
+                        <input type="text" placeholder="Username" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <span class="icon email-icon"></span>
+                        <input type="email" placeholder="Email address" required>
+                    </div>
+                    
+                    <div class="input-row">
+                        <div class="input-group">
+                            <span class="icon password-icon"></span>
+                            <input type="password" placeholder="Password" required>
+                        </div>
+                        <div class="input-group no-icon">
+                            <input type="password" placeholder="Confirm password" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section personal-data">
+                    <h2>Personal details</h2>
+                    
+                    <div class="input-row">
+                        <input type="text" placeholder="First name">
+                        <input type="text" placeholder="Last name">
+                    </div>
+                    
+                    <div class="input-row">
+                        <select>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                        <input type="text" placeholder="mm/dd/yyyy" onfocus="(this.type='date')">
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <div class="checkbox-group">
+                    <label><input type="checkbox" checked> I want to receive news and special offers</label>
+                    <label><input type="checkbox" checked> I agree with the Terms and Conditions</label>
+                </div>
+                
+                <div class="submit-container">
+                    <button type="submit" class="submit-btn">SUBMIT</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
